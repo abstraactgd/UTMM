@@ -1,254 +1,263 @@
 {
 	"Egg": {
+		"FoodName": "Egg",
 		"Attributes": [],
-		"Description": "Egg",
 		"SellAmount": 0.1,
 		"Max": 8,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Egg"
+		"Description": "Egg",
+		"Permanent": false
 	},
 	"SuperHero": {
+		"FoodName": "Radioactive Hero",
 		"Attributes": [],
-		"Description": "A possibly radioactive sandwich that increases your damage by 280%. We are not sure about side effects.",
 		"SellAmount": 10000,
 		"Max": 1,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Radioactive Hero"
+		"Description": "A possibly radioactive sandwich that increases your damage by 280%. We are not sure about side effects.",
+		"Permanent": false
 	},
 	"TemmieFlakes": {
+		"FoodName": "Temmie Flakes",
 		"Attributes": [],
-		"Description": "It's just torn up pieces of colored construction paper.",
 		"SellAmount": 1,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Temmie Flakes"
+		"Description": "It's just torn up pieces of colored construction paper.",
+		"Permanent": false
 	},
 	"RancerSoda": {
+		"FoodName": "Rancer Soda",
 		"Attributes": [],
-		"Description": "Oh yes. The most based soda that goes hard. So bussin that it boosts your damage. So sigma, THAT IT RENEWS BY ITSELF.",
 		"SellAmount": 0,
 		"Max": 1,
 		"Legacy": true,
-		"Permanent": true,
-		"FoodName": "Rancer Soda"
+		"Description": "Oh yes. The most based soda that goes hard. So bussin that it boosts your damage. So sigma, THAT IT RENEWS BY ITSELF.",
+		"Permanent": true
 	},
 	"ButterscotchPie": {
+		"FoodName": "Butterscotch Pie",
 		"Attributes": [],
-		"Description": "Butterscotch-cinnamon pie, one slice.",
 		"SellAmount": 750,
 		"Max": 2,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Butterscotch Pie"
+		"Description": "Butterscotch-cinnamon pie, one slice.",
+		"Permanent": false
+	},
+	"AbnormalTea": {
+		"FoodName": "Abnormal Tea",
+		"Attributes": [],
+		"SellAmount": 1,
+		"Max": 1,
+		"Legacy": false,
+		"Description": ".taht htiw nuf evaH .sevitagen eht otni tsoob egamad ruoy secalp osla ti ,revewoH !yltnacifingis pu uoy sdeeps aet egnarts sihT",
+		"Permanent": false
 	},
 	"WokeFries": {
+		"FoodName": "Woke Fries",
 		"Attributes": [],
-		"Description": "The Woke Fries... A Classic .. Wokedonald meals.",
 		"SellAmount": 1250,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Woke Fries"
+		"Description": "The Woke Fries... A Classic .. Wokedonald meals.",
+		"Permanent": false
 	},
 	"MonsterCandy": {
+		"FoodName": "Monster Candy",
 		"Attributes": [],
-		"Description": "Has a distinct, non-licorice flavor.",
 		"SellAmount": 13,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Monster Candy"
+		"Description": "Has a distinct, non-licorice flavor.",
+		"Permanent": false
 	},
 	"PATRIOTICBURGER": {
+		"FoodName": "PATRIOTIC BURGER 🦅🦅🦅🇺🇸🇺🇸🇺🇸",
 		"Attributes": [],
-		"Description": "TIRED OF THE Wokedonalds burgers? Want a burger with REAL MEAT? And, patriotism? This burger is the perfect option for you! COSTS Only  $741,776",
 		"SellAmount": 370888,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "PATRIOTIC BURGER 🦅🦅🦅🇺🇸🇺🇸🇺🇸"
+		"Description": "TIRED OF THE Wokedonalds burgers? Want a burger with REAL MEAT? And, patriotism? This burger is the perfect option for you! COSTS Only  $741,776",
+		"Permanent": false
 	},
 	"SpiderDonut": {
+		"FoodName": "Spider Donut",
 		"Attributes": [],
-		"Description": "A donut made with Spider Cider in the batter.",
 		"SellAmount": 4,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Spider Donut"
+		"Description": "A donut made with Spider Cider in the batter.",
+		"Permanent": false
 	},
 	"UTMMLY": {
+		"FoodName": "UTMMly",
 		"Attributes": [],
-		"Description": "With UTMMLY, you get double the amount of liquid. Sea tea has no sugar added, more electrolytes and more B-Vitamins. Legendary Hero. BOOOOO!!!!!!!! Radioactive Hero. YEAHHHHHH!!!!!!!! Our pie uses real butter, our opponent's pies say they use \"Butter Pasteurized Prepared Butter Product.\" They can't even call it real butter. Oooh! UTMMLY also has 30 less calories, 3 less grams of fat and 8 less grams of sugar. If you look at this closeup, you can already tell which one has better ingredients. Alright, lets start off with our competitor's pie. Bro, im sorry, but thats trash. Alright, now we are trying out UTMMLY. Come on, we're not biased at all, but ours is way better. Come in close, and look at the sea tea in UTMMLY vs whatever that is. Slip vs stick, I like my sea tea slippy bruh. This is a bit of UTMMLY tea, look at the consistency, the texture. This is our competitors.",
 		"SellAmount": 350,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "UTMMly"
+		"Description": "With UTMMLY, you get double the amount of liquid. Sea tea has no sugar added, more electrolytes and more B-Vitamins. Legendary Hero. BOOOOO!!!!!!!! Radioactive Hero. YEAHHHHHH!!!!!!!! Our pie uses real butter, our opponent's pies say they use \"Butter Pasteurized Prepared Butter Product.\" They can't even call it real butter. Oooh! UTMMLY also has 30 less calories, 3 less grams of fat and 8 less grams of sugar. If you look at this closeup, you can already tell which one has better ingredients. Alright, lets start off with our competitor's pie. Bro, im sorry, but thats trash. Alright, now we are trying out UTMMLY. Come on, we're not biased at all, but ours is way better. Come in close, and look at the sea tea in UTMMLY vs whatever that is. Slip vs stick, I like my sea tea slippy bruh. This is a bit of UTMMLY tea, look at the consistency, the texture. This is our competitors.",
+		"Permanent": false
 	},
 	"WeirdCandy": {
+		"FoodName": "Weird Candy",
 		"Attributes": [],
-		"Description": "he tryed to get",
 		"SellAmount": 0,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": true,
-		"FoodName": "Weird Candy"
+		"Description": "he tryed to get",
+		"Permanent": true
 	},
 	"GoosePoop": {
+		"FoodName": "Goose poopoo",
 		"Attributes": [],
-		"Description": "😛",
 		"SellAmount": 1172,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Goose poopoo"
+		"Description": "😛",
+		"Permanent": false
 	},
 	"NiceCream": {
+		"FoodName": "Nice Cream",
 		"Attributes": [],
-		"Description": "Instead of a joke, the wrapper says something nice.",
 		"SellAmount": 13,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Nice Cream"
+		"Description": "Instead of a joke, the wrapper says something nice.",
+		"Permanent": false
 	},
 	"SWEDISHMEATBALLS": {
+		"FoodName": "Svenska Köttbullar",
 		"Attributes": [],
-		"Description": "Jäg älskar Svenska Köttbullar! De är SUPER goda!",
 		"SellAmount": 3333,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Svenska Köttbullar"
+		"Description": "Jäg älskar Svenska Köttbullar! De är SUPER goda!",
+		"Permanent": false
 	},
 	"CRAZYHAMBURGER": {
+		"FoodName": "crazy hamburg",
 		"Attributes": [],
-		"Description": "mmmmmmm",
 		"SellAmount": 0,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": true,
-		"FoodName": "crazy hamburg"
+		"Description": "mmmmmmm",
+		"Permanent": true
 	},
 	"MTTSteak": {
+		"FoodName": "Steak in the Shape of Mettaton's Face",
 		"Attributes": [],
-		"Description": "Huge steak in the shape of Mettaton's Face. (is it really made out of real meat?)",
 		"SellAmount": 250,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Steak in the Shape of Mettaton's Face"
+		"Description": "Huge steak in the shape of Mettaton's Face. (is it really made out of real meat?)",
+		"Permanent": false
 	},
 	"JunkFood": {
+		"FoodName": "Junk Food",
 		"Attributes": [],
-		"Description": "Food that was probably once thrown away.",
 		"SellAmount": 13,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Junk Food"
+		"Description": "Food that was probably once thrown away.",
+		"Permanent": false
 	},
 	"KetoBread": {
+		"FoodName": "Keto Bread",
 		"Attributes": [],
-		"Description": "Ketro bread is very GOOD and WOKE for you!",
 		"SellAmount": 300,
 		"Max": 8,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Keto Bread"
+		"Description": "Ketro bread is very GOOD and WOKE for you!",
+		"Permanent": false
 	},
 	"PronounBurger": {
+		"FoodName": "Pronoun Burger",
 		"Attributes": [],
-		"Description": "The Wokedonalds.. are corruption the buregr.. AHHHHHH!!!!! Ohio",
 		"SellAmount": 1000,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Pronoun Burger"
+		"Description": "The Wokedonalds.. are corruption the buregr.. AHHHHHH!!!!! Ohio",
+		"Permanent": false
 	},
 	"PlantBasedBurger": {
+		"FoodName": "Plant Based Burger",
 		"Attributes": [],
-		"Description": "This burger is 100% plant based! Amazing for the WOKE!",
 		"SellAmount": 2500,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Plant Based Burger"
+		"Description": "This burger is 100% plant based! Amazing for the WOKE!",
+		"Permanent": false
 	},
 	"GlutenFreeShake": {
+		"FoodName": "Gluten Free Shake",
 		"Attributes": [],
-		"Description": "NO ANimals were FARMED in the making of this WOKE drink.  It is so woke, that it makes you GO FASTER! We do not know what it is truly made out of.",
 		"SellAmount": 1750,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Gluten Free Shake"
+		"Description": "NO ANimals were FARMED in the making of this WOKE drink.  It is so woke, that it makes you GO FASTER! We do not know what it is truly made out of.",
+		"Permanent": false
 	},
 	"HotDog": {
+		"FoodName": "Hot Dog...?",
 		"Attributes": [],
-		"Description": "The \"meat\" is made of something called a \"water sausage\".",
 		"SellAmount": 15,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Hot Dog...?"
+		"Description": "The \"meat\" is made of something called a \"water sausage\".",
+		"Permanent": false
 	},
 	"LHero": {
+		"FoodName": "Legendary Hero",
 		"Attributes": [],
-		"Description": "Sandwich shaped like a sword. Increases damage by 4% when eaten.",
 		"SellAmount": 150,
 		"Max": 4,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Legendary Hero"
+		"Description": "Sandwich shaped like a sword. Increases damage by 4% when eaten.",
+		"Permanent": false
 	},
 	"Grass": {
+		"FoodName": "Grass",
 		"Attributes": [],
-		"Description": "From the ground. Gross.",
 		"SellAmount": 1250,
 		"Max": 8,
 		"Legacy": false,
-		"Permanent": false,
-		"FoodName": "Grass"
+		"Description": "From the ground. Gross.",
+		"Permanent": false
 	},
 	"SeaTea": {
+		"FoodName": "Sea Tea",
 		"Attributes": [],
-		"Description": "Made from glowing marshwater. For whatever reasons, it increases your speed.",
 		"SellAmount": 9,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Sea Tea"
+		"Description": "Made from glowing marshwater. For whatever reasons, it increases your speed.",
+		"Permanent": false
 	},
 	"BaggaShrimps": {
+		"FoodName": "Bag of Money",
 		"Attributes": [],
-		"Description": "LOTSA 💵💵💵💵💵🤑🤑🤑💰💰💹💹",
 		"SellAmount": 0,
 		"Max": 1,
 		"Legacy": false,
-		"Permanent": true,
-		"FoodName": "Bag of Money"
+		"Description": "LOTSA 💵💵💵💵💵🤑🤑🤑💰💰💹💹",
+		"Permanent": true
 	},
 	"Glamburger": {
+		"FoodName": "Glamburger",
 		"Attributes": [],
-		"Description": "A hamburger made of edible glitter and sequins.",
 		"SellAmount": 60,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Glamburger"
+		"Description": "A hamburger made of edible glitter and sequins.",
+		"Permanent": false
 	},
 	"PopatoChisps": {
+		"FoodName": "Popato Chisps",
 		"Attributes": [],
-		"Description": "Regular old popato chisps.",
 		"SellAmount": 14,
 		"Max": 8,
 		"Legacy": true,
-		"Permanent": false,
-		"FoodName": "Popato Chisps"
+		"Description": "Regular old popato chisps.",
+		"Permanent": false
 	}
 }

@@ -1,128 +1,128 @@
 {
 	"RancerStick": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Stick (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Stick (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "Stick",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"RancerPan": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Burnt Pan (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Burnt Pan (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "BurntPan",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"MarhsmallowStick": {
-		"Description": "WOAAAAH!!!!",
-		"WeaponName": "Nuclear Bomb",
 		"Attributes": [],
+		"WeaponName": "Nuclear Bomb",
+		"Rarity": "Creator",
 		"SkinOf": "EPICStick",
-		"Rarity": "Creator"
+		"Description": "WOAAAAH!!!!"
 	},
 	"RancerToyKnife": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Toy Knife (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Toy Knife (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "ToyKnife",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"NewSeriousStaff": {
-		"Description": "This staff means seriousness. Rewarded from defeating The \"Pibby Toilet\", nothing will be in your way. Press Q (B on console) to spawn an army of toilets, and E (X on consoles) to cast an HP draining laser. Gets more powerful the stronger slop weapons you own.",
-		"WeaponName": "Serious Staff",
 		"Attributes": [],
+		"WeaponName": "Serious Staff",
+		"Rarity": "Serious",
 		"SkinOf": "ToiletStaff",
-		"Rarity": "Serious"
+		"Description": "This staff means seriousness. Rewarded from defeating The \"Pibby Toilet\", nothing will be in your way. Press Q (B on console) to spawn an army of toilets, and E (X on consoles) to cast an HP draining laser. Gets more powerful the stronger slop weapons you own."
 	},
 	"JolliestGift": {
-		"Description": "Spread the joy of christmas with this gift!",
-		"WeaponName": "Jolliest Gift",
 		"Attributes": [],
+		"WeaponName": "Jolliest Gift",
+		"Rarity": "Jolly",
 		"SkinOf": "MusicalKnife",
-		"Rarity": "Jolly"
+		"Description": "Spread the joy of christmas with this gift!"
 	},
 	"CoolKnife": {
-		"Description": "[REDACTED]",
-		"WeaponName": "[TEST] Cool Knife",
 		"Attributes": [],
+		"WeaponName": "[TEST] Cool Knife",
+		"Rarity": "Creator",
 		"SkinOf": "TrueKnife",
-		"Rarity": "Creator"
+		"Description": "[REDACTED]"
 	},
 	"RancerDagger": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Worn Dagger (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Worn Dagger (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "WornDagger",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"RancerNoteBook": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Torn Notebook (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Torn Notebook (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "TornNotebook",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"Birdnote": {
-		"Description": "The Bird will help you.",
-		"WeaponName": "BIRDNOTE",
 		"Attributes": [],
+		"WeaponName": "BIRDNOTE",
+		"Rarity": "Serious",
 		"SkinOf": "Michaelnote",
-		"Rarity": "Serious"
+		"Description": "The Bird will help you."
 	},
 	"SeriousStaff": {
-		"Description": "poopoo staff",
-		"WeaponName": "(In Mario voice) Hey it's me, Mario!\nLet's eat a mushroom!\nMmm, delicious, delicious.\nOh no, it's making my stomach all grumbly.\nThis mushroom is gonna give me the poo-poo's.\n(Farting noise)\nOh I'm farting, no one can touch me, I smell so bad it kills all the bad guys, but I cannot\n\nstop running.\nWeeeeeee.\nOh, I'm making the water dirty.\n\nHey there's Bowser.\nNo!\nDon't put the fire on the fart!",
 		"Attributes": [],
+		"WeaponName": "(In Mario voice) Hey it's me, Mario!\nLet's eat a mushroom!\nMmm, delicious, delicious.\nOh no, it's making my stomach all grumbly.\nThis mushroom is gonna give me the poo-poo's.\n(Farting noise)\nOh I'm farting, no one can touch me, I smell so bad it kills all the bad guys, but I cannot\n\nstop running.\nWeeeeeee.\nOh, I'm making the water dirty.\n\nHey there's Bowser.\nNo!\nDon't put the fire on the fart!",
+		"Rarity": "Common",
 		"SkinOf": "ToiletStaff",
-		"Rarity": "Common"
+		"Description": "poopoo staff"
 	},
 	"IceKnife": {
-		"Description": "Oh cool. It froze. Oh and this is literally just a dagger covered in ice.",
-		"WeaponName": "Ice Knife",
 		"Attributes": [],
+		"WeaponName": "Ice Knife",
+		"Rarity": "Uncommon",
 		"SkinOf": "WornDagger",
-		"Rarity": "Uncommon"
+		"Description": "Oh cool. It froze. Oh and this is literally just a dagger covered in ice."
 	},
 	"CharcoalStick": {
-		"Description": "Literally a stick made out of charcoal, with charcoal. You have been a naughty one, haven't you?",
-		"WeaponName": "Charcoal on a Stick",
 		"Attributes": [],
+		"WeaponName": "Charcoal on a Stick",
+		"Rarity": "Common",
 		"SkinOf": "Stick",
-		"Rarity": "Common"
+		"Description": "Literally a stick made out of charcoal, with charcoal. You have been a naughty one, haven't you?"
 	},
 	"CandyKnife": {
-		"Description": "No! Stop! Don't eat it!",
-		"WeaponName": "Candy Knife",
 		"Attributes": [],
+		"WeaponName": "Candy Knife",
+		"Rarity": "Determination",
 		"SkinOf": "RealKnife",
-		"Rarity": "Determination"
+		"Description": "No! Stop! Don't eat it!"
 	},
 	"SnowyGlove": {
-		"Description": "A red glove covered in snow.",
-		"WeaponName": "Snowy glove",
 		"Attributes": [],
+		"WeaponName": "Snowy glove",
+		"Rarity": "Common",
 		"SkinOf": "ToughGlove",
-		"Rarity": "Common"
+		"Description": "A red glove covered in snow."
 	},
 	"RETROKatana": {
-		"Description": "so retro...",
-		"WeaponName": "Retro Katana",
 		"Attributes": [],
+		"WeaponName": "Retro Katana",
+		"Rarity": "Common",
 		"SkinOf": "CorruptKatana",
-		"Rarity": "Common"
+		"Description": "so retro..."
 	},
 	"RancerToughGlove": {
-		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer",
-		"WeaponName": "Tough Glove (Rancer Edition)",
 		"Attributes": [],
+		"WeaponName": "Tough Glove (Rancer Edition)",
+		"Rarity": "GamePass",
 		"SkinOf": "ToughGlove",
-		"Rarity": "GamePass"
+		"Description": "Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer Rancer"
 	},
 	"GrinchBook": {
-		"Description": "Oh cool! A pretty ORIGINAL and good book. it's not like it has been made before!",
-		"WeaponName": "'The green human who ruined christmas' book",
 		"Attributes": [],
+		"WeaponName": "'The green human who ruined christmas' book",
+		"Rarity": "Epic",
 		"SkinOf": "TornNotebook",
-		"Rarity": "Epic"
+		"Description": "Oh cool! A pretty ORIGINAL and good book. it's not like it has been made before!"
 	}
 }
