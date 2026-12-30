@@ -664,28 +664,6 @@
 		"Music": "",
 		"MaxPlayers": 3
 	},
-	"Slop_195_4": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1846790967",
-		"LinkedBattle": "Slop_195_5",
-		"MaxPlayers": 6
-	},
 	"Oggod": {
 		"Share": true,
 		"AssetsUsed": [
@@ -738,28 +716,6 @@
 		"Category": "Undertale",
 		"Music": "rbxassetid://9082631309",
 		"MaxPlayers": 1
-	},
-	"Slop_195_3": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1840141248",
-		"LinkedBattle": "Slop_195_4",
-		"MaxPlayers": 6
 	},
 	"MelterAsgore": {
 		"Share": true,
@@ -904,30 +860,6 @@
 		"Music": "",
 		"MaxPlayers": 2
 	},
-	"Slop_129_4": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": {
-			"NaturalTier": "S"
-		},
-		"Gold": 5694453,
-		"RewardWeapon": "Slop_128882597_1447",
-		"XP": 6326537,
-		"IgnoreUnlessFought": true,
-		"DisableFood": true,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "SLEEP",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://115447462951099",
-		"MaxPlayers": 6
-	},
 	"Whimsun": {
 		"Share": true,
 		"AssetsUsed": [
@@ -948,47 +880,6 @@
 		"Category": "Undertale",
 		"Music": "rbxassetid://9082631309",
 		"MaxPlayers": 1
-	},
-	"R2DAJokeSquad": {
-		"Share": true,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 10000,
-		"RewardWeapon": "LeadPipe",
-		"XP": 5000,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 100,
-		"DisableWeapons": false,
-		"BattleName": "oh my God r2da Bosses",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "",
-		"MaxPlayers": 50
-	},
-	"Slop_129_2": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
-		"IgnoreUnlessFought": true,
-		"DisableFood": true,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "SLEEP",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://101443293051695",
-		"LinkedBattle": "Slop_129_3",
-		"MaxPlayers": 6
 	},
 	"pjnkyfroggit": {
 		"Share": true,
@@ -1081,77 +972,6 @@
 		"Music": "rbxassetid://9082791164",
 		"LinkedBattle": "BOSSRUSH_papyrus",
 		"MaxPlayers": 3
-	},
-	"REDACTED": {
-		"Share": true,
-		"AssetsUsed": [
-			"RedactedBlaster",
-			"redact",
-			"RedactFly",
-			"REDACTEDrise",
-			"RedactedCorrupt",
-			"RedactedCornerCorrupt"
-		],
-		"Attributes": [],
-		"Gold": 1666,
-		"XP": 666,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 100,
-		"DisableWeapons": false,
-		"BattleName": "[UNFINISHED] [redacted]",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"Legacy": true,
-		"Category": "Undertale",
-		"Music": "rbxassetid://12387991472",
-		"MaxPlayers": 2
-	},
-	"AGold": {
-		"Share": false,
-		"AssetsUsed": [
-			"FallingStarBig",
-			"StarCircleOutBig",
-			"FingerBullet1",
-			"ShockerBreakerSmall",
-			"RedSpinnerSpring",
-			"RedSpark",
-			"AG_EyeBeam",
-			"VoidExpand",
-			"SkyBreaker",
-			"FireCircleAsgore",
-			"GasterBlaster",
-			"BoneAttackTop",
-			"MiniDummy",
-			"MadDummyPuff",
-			"HandBlaster",
-			"Spear",
-			"SpearRise",
-			"BlockRain",
-			"FallingStar",
-			"StarCircleOut",
-			"fourwall",
-			"CoolSword",
-			"StaticElimination1",
-			"StaticElimination2",
-			"StaticElimination3",
-			"StaticElimination4"
-		],
-		"Attributes": [],
-		"Gold": -9223372036854776000,
-		"XP": -999,
-		"IgnoreUnlessFought": true,
-		"DisableFood": true,
-		"LOVE": 100,
-		"DisableWeapons": false,
-		"BattleName": "Fate",
-		"FragmentChance": 0,
-		"Resets": 20,
-		"Legacy": true,
-		"Category": "END.",
-		"Music": "rbxassetid://458157051",
-		"LinkedBattle": "AGold",
-		"MaxPlayers": 1
 	},
 	"AGFake": {
 		"Share": false,
@@ -1331,50 +1151,6 @@
 		"Music": "",
 		"MaxPlayers": 3
 	},
-	"Slop_195_2": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1843090265",
-		"LinkedBattle": "Slop_195_3",
-		"MaxPlayers": 6
-	},
-	"Slop_195_5": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1846729551",
-		"LinkedBattle": "Slop_195_6",
-		"MaxPlayers": 6
-	},
 	"GokuSansVSsaitama": {
 		"Share": true,
 		"AssetsUsed": [
@@ -1469,30 +1245,6 @@
 		"Category": "Undertale",
 		"Music": "rbxassetid://9082631309",
 		"MaxPlayers": 1
-	},
-	"Slop_195_6": {
-		"Share": false,
-		"AssetsUsed": [],
-		"Attributes": {
-			"NaturalTier": "Sigma"
-		},
-		"Gold": 354497,
-		"RewardWeapon": "Slop_128882597_1481",
-		"XP": 393846,
-		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
-		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
-		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1837536837",
-		"MaxPlayers": 6
 	},
 	"TheRedBaron": {
 		"Share": true,
@@ -3605,27 +3357,30 @@
 		"LinkedBattle": "UndyneGreenEnding",
 		"MaxPlayers": 2
 	},
-	"Slop_129_1": {
-		"Share": false,
-		"AssetsUsed": [],
+	"REDACTED": {
+		"Share": true,
+		"AssetsUsed": [
+			"RedactedBlaster",
+			"redact",
+			"RedactFly",
+			"REDACTEDrise",
+			"RedactedCorrupt",
+			"RedactedCornerCorrupt"
+		],
 		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
+		"Gold": 1666,
+		"XP": 666,
 		"IgnoreUnlessFought": true,
-		"DisableFood": true,
-		"LOVE": 1,
+		"DisableFood": false,
+		"LOVE": 100,
 		"DisableWeapons": false,
-		"BattleName": "SLEEP",
+		"BattleName": "[UNFINISHED] [redacted]",
 		"FragmentChance": 0,
 		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://127251981695845",
-		"LinkedBattle": "Slop_129_2",
-		"MaxPlayers": 6
+		"Legacy": true,
+		"Category": "Undertale",
+		"Music": "rbxassetid://12387991472",
+		"MaxPlayers": 2
 	},
 	"BOSSRUSH_undyne": {
 		"Share": true,
@@ -3653,27 +3408,24 @@
 		"LinkedBattle": "BOSSRUSH_mtt",
 		"MaxPlayers": 3
 	},
-	"Slop_129_3": {
-		"Share": false,
+	"R2DAJokeSquad": {
+		"Share": true,
 		"AssetsUsed": [],
 		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
+		"Gold": 10000,
+		"RewardWeapon": "LeadPipe",
+		"XP": 5000,
 		"IgnoreUnlessFought": true,
-		"DisableFood": true,
-		"LOVE": 1,
+		"DisableFood": false,
+		"LOVE": 100,
 		"DisableWeapons": false,
-		"BattleName": "SLEEP",
+		"BattleName": "oh my God r2da Bosses",
 		"FragmentChance": 0,
 		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
 		"Legacy": false,
 		"Category": "Ohio",
-		"Music": "rbxassetid://72625866394623",
-		"LinkedBattle": "Slop_129_4",
-		"MaxPlayers": 6
+		"Music": "",
+		"MaxPlayers": 50
 	},
 	"WitchToriel": {
 		"Share": true,
@@ -3767,27 +3519,51 @@
 		"Music": "rbxassetid://1838788708",
 		"MaxPlayers": 4
 	},
-	"Slop_195_1": {
+	"AGold": {
 		"Share": false,
-		"AssetsUsed": [],
+		"AssetsUsed": [
+			"FallingStarBig",
+			"StarCircleOutBig",
+			"FingerBullet1",
+			"ShockerBreakerSmall",
+			"RedSpinnerSpring",
+			"RedSpark",
+			"AG_EyeBeam",
+			"VoidExpand",
+			"SkyBreaker",
+			"FireCircleAsgore",
+			"GasterBlaster",
+			"BoneAttackTop",
+			"MiniDummy",
+			"MadDummyPuff",
+			"HandBlaster",
+			"Spear",
+			"SpearRise",
+			"BlockRain",
+			"FallingStar",
+			"StarCircleOut",
+			"fourwall",
+			"CoolSword",
+			"StaticElimination1",
+			"StaticElimination2",
+			"StaticElimination3",
+			"StaticElimination4"
+		],
 		"Attributes": [],
-		"Gold": 0,
-		"XP": 0,
+		"Gold": -9223372036854776000,
+		"XP": -999,
 		"IgnoreUnlessFought": true,
-		"DisableFood": false,
-		"LOVE": 1,
+		"DisableFood": true,
+		"LOVE": 100,
 		"DisableWeapons": false,
-		"BattleName": "Digital Bee",
+		"BattleName": "Fate",
 		"FragmentChance": 0,
-		"Resets": 0,
-		"ForcedStats": {
-			"ItemsRestricted": true
-		},
-		"Legacy": false,
-		"Category": "Ohio",
-		"Music": "rbxassetid://1846790967",
-		"LinkedBattle": "Slop_195_2",
-		"MaxPlayers": 6
+		"Resets": 20,
+		"Legacy": true,
+		"Category": "END.",
+		"Music": "rbxassetid://458157051",
+		"LinkedBattle": "AGold",
+		"MaxPlayers": 1
 	},
 	"SantaSansPart2": {
 		"Share": false,
